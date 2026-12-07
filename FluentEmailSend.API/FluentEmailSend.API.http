@@ -1,0 +1,6 @@
+@FluentEmailSend.API_HostAddress = http://localhost:5051
+
+GET {{FluentEmailSend.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

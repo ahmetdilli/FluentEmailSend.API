@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37216.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FluentEmailSend.API", "FluentEmailSend.API\FluentEmailSend.API.csproj", "{C087E8CD-086A-40FF-AF9F-55D5C3D951B2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FluentEmailSend.AppHost", "FluentEmailSend.AppHost\FluentEmailSend.AppHost.csproj", "{24093F4A-2604-4C2C-B257-AE382BA97798}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C087E8CD-086A-40FF-AF9F-55D5C3D951B2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C087E8CD-086A-40FF-AF9F-55D5C3D951B2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C087E8CD-086A-40FF-AF9F-55D5C3D951B2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C087E8CD-086A-40FF-AF9F-55D5C3D951B2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{24093F4A-2604-4C2C-B257-AE382BA97798}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{24093F4A-2604-4C2C-B257-AE382BA97798}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{24093F4A-2604-4C2C-B257-AE382BA97798}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{24093F4A-2604-4C2C-B257-AE382BA97798}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D296A3A7-BCAA-4025-BDE1-5659222E8D24}
+	EndGlobalSection
+EndGlobal
